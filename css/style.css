@@ -147,7 +147,7 @@ header {
 }
 
 .nav_bar {
-    margin-top: 15px;
+    padding-top: 15px;
 }
 
 .logo {
@@ -195,7 +195,7 @@ header {
 
 /* ==== hero ==== */
 .hero {
-    margin-top: 50px;
+    padding: 80px 0;
     gap: 10px;
 }
 
@@ -290,12 +290,45 @@ header {
 }
 
 .lamp {
-    padding: 0;
+    padding: 0px 20px;
+}
+
+/* ==== new arrivals ==== */
+.product_card img {
+    background-color: var(--product-card-bg);
+    padding: 30px;
+    width: 205px;
+    height: 190px;
+}
+
+.active_sale,
+.old_sale {
+    min-width: 50px;
+    height: 20px;
+    color: white;
+    top: 5px;
+    right: 0px;
+}
+
+.active_sale {
+    background-color: var(--badge-sale-green-bg);
+}
+
+.old_sale {
+    background-color: var(--badge-sale-orange-bg);
 }
 
 @media (max-width: 767px) {
     header>.container {
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+    .categories {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 100%;
     }
 }
