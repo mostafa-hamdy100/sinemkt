@@ -1,0 +1,251 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+:root {
+
+    /* Header */
+    --logo-text: #333333;
+    --logo-accent: #f0a030;
+    --nav-link: #444444;
+    --nav-link-active: #f0a030;
+    --header-icon: #888888;
+    --cart-badge-bg: #f0a030;
+    --cart-badge-text: #ffffff;
+
+    /* Hero Slider */
+    --hero-bg: #fafafe;
+    --hero-subtitle: #777777;
+    --hero-title: #444444;
+    --hero-desc: #8a8a8a;
+    --hero-price: #333333;
+    --hero-old-price: #aaaaaa;
+    --hero-price-line: #999999;
+    --hero-btn-bg: #f0a030;
+    --hero-btn-text: #ffffff;
+    --hero-link: #f0a030;
+    --hero-dot-border: #f0a030;
+    --hero-dot-active: #f0a030;
+
+    /* Category Cards */
+    --category-card-bg: #f5f5fa;
+    --category-title: #555555;
+    --category-desc: #9a9a9a;
+    --category-featured-title: #444444;
+    --category-featured-price: #f0a030;
+    --category-featured-price-label: #333333;
+    --category-btn-border: #888888;
+    --category-btn-text: #555555;
+
+    /* New Arrivals */
+    --section-title: #555555;
+    --product-card-bg: #f5f5fa;
+    --product-name: #555555;
+    --product-price: #555555;
+    --badge-sale-orange-bg: #e09a3e;
+    --badge-sale-green-bg: #3de03d;
+    --badge-text: #ffffff;
+
+    /* Promo Banner */
+    --promo-overlay-bg: #3b4448;
+    --promo-title: #ffffff;
+    --promo-text: #ffffff;
+    --promo-price-highlight: #f0a030;
+    --promo-btn-bg: #f0a030;
+    --promo-btn-text: #ffffff;
+
+    /* Featured Products */
+    --featured-star: #f0b030;
+    --featured-star-empty: #888888;
+    --featured-review-count: #9a9a9a;
+    --featured-name: #555555;
+    --featured-price: #555555;
+
+    /* Latest Blog */
+    --blog-title: #444444;
+    --blog-meta: #9a9a9a;
+    --blog-excerpt: #8a8a8a;
+
+    /* Brands */
+    --brands-bg: #f5f6fb;
+    --brands-logo: #c5c8d6;
+
+    /* Footer */
+    --footer-bg: #fafafe;
+    --footer-heading: #333333;
+    --footer-link: #9a9a9a;
+    --footer-text: #9a9a9a;
+    --newsletter-input-bg: #ffffff;
+    --newsletter-placeholder: #aaaaaa;
+    --newsletter-icon: #f0a030;
+    --newsletter-shadow: rgba(0, 0, 0, 0.1);
+
+    /* Footer Bottom */
+    --footer-bottom-bg: #f5f6fb;
+    --footer-social-icon: #888888;
+    --footer-copyright: #9a9a9a;
+    --scroll-top-bg: #f8d9a8;
+    --scroll-top-icon: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+.relative {
+    position: relative
+}
+
+.absolute {
+    position: absolute;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify_content {
+    justify-content: space-between;
+}
+
+.items_center {
+    align-items: center;
+}
+
+.align_text {
+    text-align: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.flex_column {
+    flex-direction: column;
+}
+
+.center {
+    justify-content: center;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+/* ===== header ==== */
+header {
+    background-color: var(--hero-bg);
+}
+
+.nav_bar {
+    margin-top: 15px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo_text {
+    color: var(--blog-meta);
+}
+
+.logo_accent {
+    color: var(--logo-accent);
+}
+
+.links,
+.nav_icons {
+    list-style: none;
+    gap: 35px;
+}
+
+.link_active {
+    color: var(--nav-link-active);
+}
+
+.links a {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.nav_ops {
+    font-size: 1rem;
+    color: var(--header-icon);
+}
+
+.nav_icons a span {
+    min-width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--hero-dot-active);
+    color: white;
+    top: -17px;
+    right: -10px;
+}
+
+/* ==== hero ==== */
+.hero {
+    margin-top: 50px;
+    gap: 10px;
+}
+
+.hero>.flex {
+    justify-content: space-around;
+}
+
+.hero_desc {
+    font-size: 1.3rem;
+    color: var(--hero-desc);
+}
+
+.hero_title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: var(--hero-title);
+}
+
+.hero_desc,
+.hero_title {
+    margin: 2px 0;
+}
+
+.hero_text {
+    font-size: 0.9rem;
+    margin: 20px auto;
+    color: var(--hero-subtitle);
+}
+
+.hero img {
+    width: 400px;
+    height: 320px;
+    margin-bottom: 14px;
+}
+
+.hero_cov_btn {
+    background-color: var(--hero-btn-bg);
+    color: white;
+    border: none;
+    height: 60px;
+    width: 150px;
+}
+
+.hero_uncov_btn {
+    background-color: inherit;
+    color: var(--hero-link);
+    border: none;
+    height: 60px;
+    width: 150px;
+}
+
+@media (max-width: 767px) {
+    header>.container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
