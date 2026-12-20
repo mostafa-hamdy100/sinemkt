@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
 
+body {
+    height: 80000px;
+}
+
 :root {
 
     /* Header */
@@ -241,6 +245,52 @@ header {
     border: none;
     height: 60px;
     width: 150px;
+}
+
+/* ====== categories cards ====== */
+.categories {
+    margin-top: 60px;
+    gap: 25px;
+
+}
+
+.card,
+.card_main {
+    padding: 20px;
+    max-height: 280px;
+    background-color: var(--category-card-bg);
+}
+
+.card_main {
+    gap: 15px;
+}
+
+.card img {
+    height: 120px;
+}
+
+.prod_title {
+    font-weight: 650;
+    color: var(--category-featured-title);
+}
+
+.prod_desc {
+    font-weight: 500;
+    color: var(--category-desc);
+}
+
+.prod_title span {
+    color: var(--promo-price-highlight);
+}
+
+.prod_btn {
+    padding: 15px;
+    background-color: inherit;
+    border: 1px solid var(--category-btn-border);
+}
+
+.lamp {
+    padding: 0;
 }
 
 @media (max-width: 767px) {
