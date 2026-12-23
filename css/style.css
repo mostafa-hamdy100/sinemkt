@@ -471,6 +471,17 @@ header {
     color: var(--blog-excerpt);
 }
 
+/* ==== partners ==== */
+.partners {
+    background-color: var(--brands-bg);
+    padding: 75px 125px;
+    margin: 70px 0px;
+}
+
+.partners .flex {
+    justify-content: space-around;
+}
+
 @media (max-width: 767px) {
     header>.container {
         flex-wrap: wrap;
@@ -508,5 +519,9 @@ header {
         display: flex;
         gap: 30px;
         align-items: center;
+    }
+
+    .partners {
+        padding: 70px 0;
     }
 }
