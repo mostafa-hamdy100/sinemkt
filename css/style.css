@@ -199,18 +199,19 @@ header {
     gap: 10px;
 }
 
-.hero>.flex {
+.hero .flex {
     justify-content: space-around;
 }
 
 .hero_desc {
     font-size: 1.3rem;
+    font-weight: 600;
     color: var(--hero-desc);
 }
 
 .hero_title {
     font-size: 2.4rem;
-    font-weight: bold;
+    font-weight: 600;
     color: var(--hero-title);
 }
 
@@ -221,8 +222,19 @@ header {
 
 .hero_text {
     font-size: 0.9rem;
+    line-height: 1.7;
     margin: 20px auto;
     color: var(--hero-subtitle);
+}
+
+.new_price {
+    font-weight: bold;
+    font-size: 1rem;
+    color: var(--hero-subtitle);
+}
+
+.old_price {
+    color: var(--hero-old-price);
 }
 
 .hero img {
@@ -294,6 +306,19 @@ header {
 }
 
 /* ==== new arrivals ==== */
+.new_arrivals {
+    padding: 70px 0px;
+}
+
+.new_arrivals h2 {
+    color: var(--section-title);
+    padding-bottom: 50px;
+}
+
+.new_arrivals .container {
+    row-gap: 40px;
+}
+
 .product_card img {
     background-color: var(--product-card-bg);
     padding: 30px;
@@ -318,10 +343,67 @@ header {
     background-color: var(--badge-sale-orange-bg);
 }
 
+/* ==== promo banner ==== */
+.promo_banner {
+    min-height: 520px;
+    background:
+        linear-gradient(to right,
+            rgba(59, 68, 72, 0.88) 0%,
+            rgba(59, 68, 72, 0.88) 33.3%,
+            rgba(59, 68, 72, 0.25) 33.3%,
+            rgba(59, 68, 72, 0.25) 100%),
+        url(../images/collection/sofa-collection-banner.jpg2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.promo_banner>.container {
+    padding-inline-end: 40%;
+    color: white;
+}
+
+.promo_title {
+    font-size: 1.7rem;
+}
+
+.promo_text {
+    padding-top: 20px;
+    line-height: 1.7;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.price_caption {
+    font-size: 1.1rem;
+}
+
+.promo_price {
+    color: var(--promo-price-highlight);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.promo_btn {
+    margin-top: 20px;
+    width: 150px;
+    height: 55px;
+    background-color: var(--promo-btn-bg);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+
 @media (max-width: 767px) {
     header>.container {
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+    .hero .flex {
+        gap: 20px;
+        order: 2;
     }
 
     .categories {
@@ -330,5 +412,9 @@ header {
 
     .card {
         width: 100%;
+    }
+
+    .promo_banner>.container {
+        padding-inline-end: 0;
     }
 }
