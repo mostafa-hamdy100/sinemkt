@@ -1,9 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
 
-body {
-    height: 80000px;
-}
-
 :root {
 
     /* Header */
@@ -189,8 +185,8 @@ header {
     border-radius: 50%;
     background-color: var(--hero-dot-active);
     color: white;
-    top: -17px;
-    right: -10px;
+    top: -12px;
+    right: -12px;
 }
 
 /* ==== hero ==== */
@@ -482,6 +478,76 @@ header {
     justify-content: space-around;
 }
 
+/* ==== footer ==== */
+footer {
+    margin-top: 70px;
+}
+
+.footer_sec {
+    width: 25%;
+}
+
+footer ul {
+    list-style: none;
+    padding-inline-start: 0;
+    padding: 10px 0;
+}
+
+footer ul li {
+    padding: 10px 0px;
+}
+
+footer h3 {
+    color: var(--footer-heading);
+}
+
+footer ul li a,
+.newselleter_text {
+    color: var(--footer-text);
+}
+
+footer ul li input {
+    width: 100%;
+    height: 100%;
+    padding: 10px 15px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+footer ul li i {
+    color: var(--newsletter-icon);
+    right: 15px;
+}
+
+.footer_buttom {
+    padding: 70px 0;
+    background-color: var(--footer-bottom-bg);
+    color: var(--footer-text);
+    font-size: 0.8rem;
+}
+
+.social {
+    gap: 40px;
+    padding-bottom: 20px;
+}
+
+.sasa {
+    font-weight: bold;
+    color: goldenrod;
+}
+
+/* ===== general ===== */
+a:hover {
+    color: var(--hero-dot-active);
+}
+
+.promo_btn,
+.hero_cov_btn :hover {
+    color: white;
+}
+
+
+
 @media (max-width: 767px) {
     header>.container {
         flex-wrap: wrap;
@@ -523,5 +589,13 @@ header {
 
     .partners {
         padding: 70px 0;
+    }
+
+    footer .container {
+        flex-wrap: wrap;
+    }
+
+    .footer_sec {
+        width: 50%;
     }
 }
