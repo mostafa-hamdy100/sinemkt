@@ -437,6 +437,40 @@ header {
     color: var(--featured-price);
 }
 
+/* ==== latest blog ==== */
+.blogs h2 {
+    padding: 70px 0;
+    color: var(--featured-name);
+}
+
+.blog_desc {
+    padding: 20px 0;
+    gap: 10px;
+}
+
+.blog_card img {
+    width: 300px;
+    height: 180px;
+}
+
+.blog_title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--blog-title);
+}
+
+.blog_caption {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--blog-excerpt);
+}
+
+.blog_text {
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--blog-excerpt);
+}
+
 @media (max-width: 767px) {
     header>.container {
         flex-wrap: wrap;
@@ -463,5 +497,16 @@ header {
     .featured_products .container {
         flex-wrap: wrap;
         row-gap: 35px;
+    }
+
+    .blogs .container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .blog_card {
+        display: flex;
+        gap: 30px;
+        align-items: center;
     }
 }
