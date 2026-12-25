@@ -541,12 +541,13 @@ a:hover {
     color: var(--hero-dot-active);
 }
 
-.promo_btn,
-.hero_cov_btn :hover {
+.promo_btn a:hover {
     color: white;
 }
 
-
+.hero_cov_btn :hover {
+    color: white;
+}
 
 @media (max-width: 767px) {
     header>.container {
